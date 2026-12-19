@@ -1,18 +1,5 @@
 # Samsung-Study
 Samsung Retail Chain Analysis through Power BI Dashboards
-````markdown
-# 📦 Samsung Supply Chain Analytics Dashboard
-
-### End-to-end Power BI report covering supplier performance, inventory and production quality, shipment delivery and sales results
-
-![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-![DAX](https://img.shields.io/badge/DAX-Measures-1428A0?style=for-the-badge)
-
-![Power Query](https://img.shields.io/badge/Power%20Query-ETL-217346?style=for-the-badge)
-
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
-
 
 ## 📑 Table of Contents
 
