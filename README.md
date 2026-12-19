@@ -73,8 +73,6 @@ Supply chain data is often spread across separate tables and files, which makes 
 
 ## 🗂️ Data Source
 
-
-
 The data covers suppliers, products, inventory, production quality, shipments and sales over twelve months (January to December). Main fields include order quantity, lead time, unit cost, quality score, current stock, safety stock, reorder point, defective units, delay reason, shipment cost, shipment status, revenue, profit and discount.
 
 ## 📊 Dashboard Pages
@@ -129,8 +127,9 @@ The data covers suppliers, products, inventory, production quality, shipments an
 4. Investigate the products with the highest defect counts.
 5. Plan capacity and discount strategy ahead of the year-end peak.
 
-## 🖼️ Screenshots
+## 🖼️ Screenshots/Overview of Dashboards
 
+https://github.com/ShivaniSingh33/Samsung-Study/blob/main/Snapshot%20of%20dashboards.png
 
 ## 🚀 How to Use
 
