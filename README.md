@@ -13,7 +13,6 @@ Samsung Retail Chain Analysis through Power BI Dashboards
 8. [Key Findings](#-key-findings)
 9. [Recommendations](#-recommendations)
 10. [Screenshots](#-screenshots)
-11. [How to Use](#-how-to-use)
 
 ## 🔎 Overview
 
@@ -118,12 +117,6 @@ The data covers suppliers, products, inventory, production quality, shipments an
 
 ![Overview](https://github.com/ShivaniSingh33/Samsung-Study/blob/main/Snapshot%20of%20dashboards.png
 )
-
-## 🚀 How to Use
-
-1. Clone this repository.
-2. Open the .pbix file in Power BI Desktop.
-3. Refresh the data and use the slicers and navigation tiles to explore each page.
 
 ## 👤 Author
 [Shivani Singh]
