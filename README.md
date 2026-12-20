@@ -72,8 +72,6 @@ Supply chain data is often spread across separate tables and files, which makes 
 
 ## 🗂️ Data Source
 
-> [source of dataset  Kaggle, company exports or SQL tables.]
-
 The data covers suppliers, products, inventory, production quality, shipments and sales over twelve months (January to December). Main fields include order quantity, lead time, unit cost, quality score, current stock, safety stock, reorder point, defective units, delay reason, shipment cost, shipment status, revenue, profit and discount.
 
 ---
