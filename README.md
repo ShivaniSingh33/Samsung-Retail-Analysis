@@ -1,5 +1,6 @@
-# Samsung-Study
-Samsung Retail Chain Analysis through Power BI Dashboards
+# 📦 Samsung Supply Chain Analytics Dashboard
+
+### End-to-end Power BI report covering supplier performance, inventory and production quality, shipment delivery and sales results
 
 ## 📑 Table of Contents
 
@@ -13,6 +14,10 @@ Samsung Retail Chain Analysis through Power BI Dashboards
 8. [Key Findings](#-key-findings)
 9. [Recommendations](#-recommendations)
 10. [Screenshots](#-screenshots)
+11. [How to Use](#-how-to-use)
+12. [Author](#-author)
+
+---
 
 ## 🔎 Overview
 
@@ -22,15 +27,17 @@ Intended users: supply chain managers, procurement and logistics teams, inventor
 
 ### Headline Figures
 
-| Metric |                        | Value |
+| Metric | Value |
+|---|---|
+| Total order quantity | 129K |
+| Inventory quantity | 160K |
+| Shipment quantity | 3M |
+| Shipments delivered | 75.29% |
+| Average supplier lead time | About 11.5 |
+| Average supplier quality score | About 96.6 |
+| Number of suppliers | 7 |
 
-| Total order quantity            | 129K |
-| Inventory quantity              | 160K |
-| Shipment quantity               | 3M |
-| Shipments delivered             | 75.29% |
-| Average supplier lead time      | About 11.5 |
-| Average supplier quality score  | About 96.6 |
-| Number of suppliers             | 7 |
+---
 
 ## ❓ Business Problem
 
@@ -41,25 +48,35 @@ Supply chain data is often spread across separate tables and files, which makes 
 - What causes shipment delays, and how much does shipping cost?
 - Which sales channels generate the most revenue and profit?
 
+---
+
 ## 🎯 Objectives
 
 - Provide one interactive view of the whole supply chain
 - Support supplier selection, stock replenishment and logistics decisions
 - Show monthly trends in orders, defects, inventory value, shipment cost and revenue
 
+---
+
 ## 🛠️ Tech Stack
 
-| Tool |           |Purpose |
-
+| Tool | Purpose |
+|---|---|
 | Power BI Desktop | Report design and visualization |
-| Power Query      | Data cleaning and transformation |
-| DAX              | Calculated measures such as lead time, defect rate, delivery rate and revenue growth |
-| Data Modeling    | Relationships between supplier, product, inventory, shipment and sales tables |
-| .pbix and .png   | Report file and dashboard previews |
+| Power Query | Data cleaning and transformation |
+| DAX | Calculated measures such as lead time, defect rate, delivery rate and revenue growth |
+| Data Modeling | Relationships between supplier, product, inventory, shipment and sales tables |
+| .pbix and .png | Report file and dashboard previews |
+
+---
 
 ## 🗂️ Data Source
 
+> [Add the source of your dataset here, for example Kaggle, company exports or SQL tables.]
+
 The data covers suppliers, products, inventory, production quality, shipments and sales over twelve months (January to December). Main fields include order quantity, lead time, unit cost, quality score, current stock, safety stock, reorder point, defective units, delay reason, shipment cost, shipment status, revenue, profit and discount.
+
+---
 
 ## 📊 Dashboard Pages
 
@@ -88,15 +105,19 @@ The data covers suppliers, products, inventory, production quality, shipments an
 - Revenue, profit and growth by month
 - Discount rate compared with quantity sold and revenue by category
 
+---
+
 ## 📐 Measures Used
 
-| Page |    | Measures |
-
-| Supplier  | Order_Quantity, Average Lead Time, Total Unit Cost, Average Quality Score |
+| Page | Measures |
+|---|---|
+| Supplier | Order_Quantity, Average Lead Time, Total Unit Cost, Average Quality Score |
 | Inventory | Inventory_Value, Average defective_units, Defect Rate, Current_Stock, Safety_Stock, Reorder_Point |
-| Shipment  | Total_Delay, Total_Delivered_Shipment, Total_Shipment_Cost, Delivered Rate |
-| Customer  | Total_Revenue, Profit, Growth_Revenue, Discount_Rate, Quantity Sold |
+| Shipment | Total_Delay, Total_Delivered_Shipment, Total_Shipment_Cost, Delivered Rate |
+| Customer | Total_Revenue, Profit, Growth_Revenue, Discount_Rate, Quantity Sold |
 
+
+---
 
 ## 📈 Key Findings
 
@@ -104,6 +125,8 @@ The data covers suppliers, products, inventory, production quality, shipments an
 - Supplier quality scores are consistently high, and lead times range from 9 to 12.
 - Order volume, defects, inventory value and shipment cost all rise toward the end of the year.
 - Revenue and profit are split across three channel types in nearly the same proportions.
+
+---
 
 ## ✅ Recommendations
 
@@ -113,10 +136,14 @@ The data covers suppliers, products, inventory, production quality, shipments an
 4. Investigate the products with the highest defect counts.
 5. Plan capacity and discount strategy ahead of the year-end peak.
 
-## 🖼️ Screenshots/Overview of Dashboards
+---
 
-![Overview](https://github.com/ShivaniSingh33/Samsung-Study/blob/main/Snapshot%20of%20dashboards.png
-)
+## 🖼️ Screenshots
+
+![Executive Overview](images/executive-overview.png)
 
 ## 👤 Author
+
 [Shivani Singh]
+
+[LinkedIn](http://linkedin.com/in/shivanisingh33)
