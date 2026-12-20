@@ -138,9 +138,9 @@ The data covers suppliers, products, inventory, production quality, shipments an
 
 ---
 
-## 🖼️ Screenshots
+## 🖼️ Overview:
 
-![Executive Overview](images/executive-overview.png)
+![Executive Overview](https://github.com/ShivaniSingh33/Samsung-Study/blob/main/Snapshot%20of%20dashboards.png)
 
 ## 👤 Author
 
