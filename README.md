@@ -13,7 +13,7 @@
 7. [Measures Used](#-measures-used)
 8. [Key Findings](#-key-findings)
 9. [Recommendations](#-recommendations)
-10. [Overview](#-overview)
+10. [Overview Snapshot](#-Overview-snapshot)
 
 ---
 
